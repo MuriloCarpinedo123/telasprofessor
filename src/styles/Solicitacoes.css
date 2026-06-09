@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 30px;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.config {
+    margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+}
+
+.titulo {
+    color: #2400c7;
+}
+.Rspnd {
+    background-color: #2400c7;
+    color: white;
+    border: none;
+    cursor: pointer;
+   
+}

@@ -1,0 +1,24 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background: #2400c7;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: white;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.cps {
+    width:100px;
+    display: block;
+    margin: 150px auto 0 auto;
+}
